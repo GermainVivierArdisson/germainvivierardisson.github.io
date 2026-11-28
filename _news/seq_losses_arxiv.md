@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-:link: New preprint out: [On the Difficulty of Sequence-Level Supervised Learning for Autoregressive Language Models](https://arxiv.org/abs/2611.16736) :link:
+:link: Check our new preprint [On the Difficulty of Sequence-Level Supervised Learning for Autoregressive Language Models](https://arxiv.org/abs/2611.16736) :link:
